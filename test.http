@@ -1,0 +1,6 @@
+POST http://localhost:8080/api/ai/chat
+Content-Type: application/json
+
+{
+  "message": "今天天气怎么样？"
+}
